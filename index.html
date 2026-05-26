@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="林墨白 - 一个追求极简与品质的独立博客">
+    <title>林墨白 | 极简博客</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-text">林墨白</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#" class="nav-link">文章</a>
+                <a href="#" class="nav-link">随笔</a>
+                <a href="#" class="nav-link">关于</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+                    <i data-lucide="sun" class="icon-sun"></i>
+                    <i data-lucide="moon" class="icon-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-carousel" id="heroCarousel">
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <article class="carousel-slide" data-index="0">
+                        <div class="slide-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-content">
+                            <span class="slide-category">设计思考</span>
+                            <h2 class="slide-title">在极简中寻找深度：当代设计语言的探索</h2>
+                            <p class="slide-excerpt">当我们谈论极简主义时，往往只关注「少」的形式，却忽略了「精」的内涵。真正的极简，是在对元素精确把控后的大胆取舍。</p>
+                            <span class="slide-date">2024年12月15日</span>
+                        </div>
+                    </article>
+                    <article class="carousel-slide" data-index="1">
+                        <div class="slide-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-content">
+                            <span class="slide-category">生活方式</span>
+                            <h2 class="slide-title">数字时代的慢生活实验</h2>
+                            <p class="slide-excerpt">一个月不刷社交媒体的尝试，让我重新审视了时间的价值。不是逃避，而是选择更真实的连接。</p>
+                            <span class="slide-date">2024年12月10日</span>
+                        </div>
+                    </article>
+                    <article class="carousel-slide" data-index="2">
+                        <div class="slide-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <div class="slide-overlay"></div>
+                        <div class="slide-content">
+                            <span class="slide-category">技术随笔</span>
+                            <h2 class="slide-title">代码的诗意：从逻辑到艺术的转变</h2>
+                            <p class="slide-excerpt">编程不仅是解决问题的工具，更是一种表达方式。当我们用诗意的眼光看待代码，会发现不一样的美。</p>
+                            <span class="slide-date">2024年12月5日</span>
+                        </div>
+                    </article>
+                </div>
+                <div class="carousel-indicators" id="carouselIndicators">
+                    <button class="indicator active" data-index="0"></button>
+                    <button class="indicator" data-index="1"></button>
+                    <button class="indicator" data-index="2"></button>
+                </div>
+                <button class="carousel-btn carousel-btn-prev" id="carouselPrev">
+                    <i data-lucide="chevron-left"></i>
+                </button>
+                <button class="carousel-btn carousel-btn-next" id="carouselNext">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            <section class="article-list" id="articleList">
+                <div class="section-header">
+                    <h3 class="section-title">最新文章</h3>
+                    <div class="category-filter" id="categoryFilter">
+                        <button class="filter-btn active" data-category="all">全部</button>
+                        <button class="filter-btn" data-category="design">设计</button>
+                        <button class="filter-btn" data-category="life">生活</button>
+                        <button class="filter-btn" data-category="tech">技术</button>
+                        <button class="filter-btn" data-category="reading">阅读</button>
+                    </div>
+                </div>
+                <div class="articles-container" id="articlesContainer">
+                </div>
+            </section>
+
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-widget about-widget">
+                    <div class="about-avatar">
+                        <div class="avatar-placeholder">林</div>
+                    </div>
+                    <h4 class="about-name">林墨白</h4>
+                    <p class="about-bio">设计师 / 写作者<br>在代码与文字之间寻找平衡<br>相信简洁的力量</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">48</span>
+                            <span class="stat-label">文章</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">12</span>
+                            <span class="stat-label">分类</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">2.3k</span>
+                            <span class="stat-label">访客</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget search-widget">
+                    <h4 class="widget-title">
+                        <i data-lucide="search"></i>
+                        搜索
+                    </h4>
+                    <div class="search-box">
+                        <input type="text" class="search-input" id="searchInput" placeholder="输入关键词搜索...">
+                        <button class="search-btn" id="searchBtn">
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget tags-widget">
+                    <h4 class="widget-title">
+                        <i data-lucide="tag"></i>
+                        标签分类
+                    </h4>
+                    <div class="tags-cloud" id="tagsCloud">
+                        <span class="tag" data-count="15">设计思考</span>
+                        <span class="tag" data-count="12">生活方式</span>
+                        <span class="tag" data-count="8">技术随笔</span>
+                        <span class="tag" data-count="6">读书笔记</span>
+                        <span class="tag" data-count="5">旅行见闻</span>
+                        <span class="tag" data-count="4">电影评论</span>
+                        <span class="tag" data-count="3">音乐赏析</span>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget popular-widget">
+                    <h4 class="widget-title">
+                        <i data-lucide="flame"></i>
+                        热门文章
+                    </h4>
+                    <ul class="popular-list" id="popularList">
+                        <li class="popular-item">
+                            <span class="popular-number">01</span>
+                            <div class="popular-content">
+                                <a href="#" class="popular-title">极简主义设计的七条原则</a>
+                                <span class="popular-views">2.5k 阅读</span>
+                            </div>
+                        </li>
+                        <li class="popular-item">
+                            <span class="popular-number">02</span>
+                            <div class="popular-content">
+                                <a href="#" class="popular-title">如何建立个人知识管理系统</a>
+                                <span class="popular-views">1.8k 阅读</span>
+                            </div>
+                        </li>
+                        <li class="popular-item">
+                            <span class="popular-number">03</span>
+                            <div class="popular-content">
+                                <a href="#" class="popular-title">深夜独处：与自己对话的时刻</a>
+                                <span class="popular-views">1.5k 阅读</span>
+                            </div>
+                        </li>
+                        <li class="popular-item">
+                            <span class="popular-number">04</span>
+                            <div class="popular-content">
+                                <a href="#" class="popular-title">从零开始理解现代前端架构</a>
+                                <span class="popular-views">1.2k 阅读</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" class="footer-link" aria-label="GitHub">
+                    <i data-lucide="github"></i>
+                </a>
+                <a href="#" class="footer-link" aria-label="Twitter">
+                    <i data-lucide="twitter"></i>
+                </a>
+                <a href="#" class="footer-link" aria-label="RSS">
+                    <i data-lucide="rss"></i>
+                </a>
+                <a href="#" class="footer-link" aria-label="邮箱">
+                    <i data-lucide="mail"></i>
+                </a>
+            </div>
+            <p class="footer-copyright">
+                © 2024 林墨白 · 用心记录生活
+            </p>
+            <p class="footer-made">
+                Crafted with simplicity
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
